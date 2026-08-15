@@ -9,7 +9,3 @@
 Kun-Kun 舞蹈模拟器！
 
 目前还有很多 bug，作为 iKun 的我还在努力修复中，今天也是为哥哥努力的一天呢！
-
-# License
-
-[MIT](https://github.com/wanghao221/ji/blob/main/LICENSE)
