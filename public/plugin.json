@@ -1,0 +1,22 @@
+{
+  "pluginName": "鸡你太美-舞蹈模拟器",
+  "description": "鸡你太美，ikun，🐔 只因你太美，Kun-Kun 舞蹈模拟器！",
+  "author": "OpenAI Codex",
+  "version": "1.0.0",
+  "main": "index.html",
+  "logo": "logo.png",
+  "development": {
+    "main": "http://localhost:5173"
+  },
+  "features": [
+    {
+      "code": "jnitamei",
+      "explain": "打开鸡你太美舞蹈模拟器，体验与Kun-Kun一起跳舞的乐趣！",
+      "cmds": [
+        "舞蹈模拟器",
+        "鸡你太美",
+        "Kun-Kun舞蹈"
+      ]
+    }
+  ]
+}
